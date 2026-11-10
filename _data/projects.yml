@@ -31,3 +31,9 @@
   posts:
     - librecrate-encrypted-document-vault
     - librecrate-is-on-fdroid
+
+- name: Against Yesterday
+  blurb: A GPS run/cycling app where every route is a race against your own personal best — live gap, ghost markers, offline maps, and a Rust engine.
+  repo: https://github.com/DavidNeurieder/AgainstYesterday
+  posts:
+    - against-yesterday-racing-your-own-ghost
